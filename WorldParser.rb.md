@@ -1,0 +1,1 @@
+The world parser allows you to create the ruby-code to generate a given world.
