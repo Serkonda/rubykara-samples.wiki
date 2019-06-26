@@ -1,1 +1,2 @@
-The world parser allows you to create the ruby-code to generate a parsed world.
+## Overview
+This parser generates a script to build the parsed world.
