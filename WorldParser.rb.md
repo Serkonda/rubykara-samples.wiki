@@ -13,7 +13,7 @@ This parser generates a script to build the parsed world.
 
 
 ## Add custom Code
-1. Search the file until you find the comment '#--KEEP'
+1. Search the file until you find the comment **'#--KEEP'**
 2. Below this it's safe to write custom methods and more
 
 
