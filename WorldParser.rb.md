@@ -4,11 +4,11 @@ This parser generates a script to build the parsed world.
 ## Parse a new World
 1. **Build a world you like**
   
-    ![](https://github.com/Serkonda/rubykara-samples/blob/wiki/.github/Wiki/exampleWorld.png)
+    <!--![](https://github.com/Serkonda/rubykara-samples/blob/wiki/.github/Wiki/exampleWorld.png)-->
 
 2. **Load the WorldParser.rb file in the scripts window**
 
-3. **Now press play**
+3. **Press play**
 
 4. **Enter a name for your script:**
     
